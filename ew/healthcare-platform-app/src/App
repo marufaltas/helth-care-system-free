@@ -1,0 +1,12 @@
+import React from 'react';
+
+function App() {
+  return (
+    <div>
+      <h1>Welcome to Healthcare Platform App</h1>
+      {/* يمكنك إضافة مكونات أخرى هنا */}
+    </div>
+  );
+}
+
+export default App;

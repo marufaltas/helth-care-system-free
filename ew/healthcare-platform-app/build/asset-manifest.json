@@ -1,0 +1,11 @@
+{
+  "files": {
+    "main.js": "/static/js/main.c0dd4d92.js",
+    "index.html": "/index.html",
+    "static/media/App": "/static/media/App.ca5f2e8fbeeb1d393d69",
+    "main.c0dd4d92.js.map": "/static/js/main.c0dd4d92.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.c0dd4d92.js"
+  ]
+}
